@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Subdomain Finder</string>
+    <string name="scanning">Scanning %1$s…</string>
+    <string name="scan_complete">Scan complete! Found %1$d subdomains in %2$.1f seconds</string>
+    <string name="error_empty_domain">Please enter a domain</string>
+    <string name="error_scan_failed">Scan failed. Please try again.</string>
+    <string name="results_count">Results (%1$d)</string>
+    <string name="export_success">Exported to %1$s</string>
+</resources>

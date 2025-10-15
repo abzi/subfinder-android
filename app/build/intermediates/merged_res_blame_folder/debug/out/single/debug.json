@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.subdomainfinder.app-merged_res-4:/layout_item_subdomain.xml.flat",
+        "source": "com.subdomainfinder.app-main-6:/layout/item_subdomain.xml"
+    },
+    {
+        "merged": "com.subdomainfinder.app-merged_res-4:/xml_file_paths.xml.flat",
+        "source": "com.subdomainfinder.app-main-6:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.subdomainfinder.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.subdomainfinder.app-main-6:/layout/activity_main.xml"
+    }
+]

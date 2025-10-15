@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Subdomain Finder</string>
+    <string name="error_empty_domain">Please enter a domain</string>
+    <string name="error_scan_failed">Scan failed. Please try again.</string>
+    <string name="export_success">Exported to %1$s</string>
+    <string name="results_count">Results (%1$d)</string>
+    <string name="scan_complete">Scan complete! Found %1$d subdomains in %2$.1f seconds</string>
+    <string name="scanning">Scanning %1$s…</string>
+    <style name="Theme.SubdomainFinder" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorPrimaryVariant">#1565C0</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#26C6DA</item>
+        <item name="colorSecondaryVariant">#0097A7</item>
+        <item name="colorOnSecondary">#000000</item>
+    </style>
+</resources>

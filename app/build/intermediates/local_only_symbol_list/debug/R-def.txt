@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+id clearButton
+id domainInput
+id exportButton
+id inputCard
+id progressBar
+id resultsCard
+id resultsRecyclerView
+id resultsTitle
+id scanButton
+id statusText
+id subdomainText
+layout activity_main
+layout item_subdomain
+string app_name
+string error_empty_domain
+string error_scan_failed
+string export_success
+string results_count
+string scan_complete
+string scanning
+style Theme.SubdomainFinder
+xml file_paths

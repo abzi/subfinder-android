@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.subdomainfinder.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.subdomainfinder.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.subdomainfinder.app-mergeDebugResources-3:/layout/item_subdomain.xml",
+        "source": "com.subdomainfinder.app-main-6:/layout/item_subdomain.xml"
+    }
+]
