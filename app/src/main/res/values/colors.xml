@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Terminal Style Colors -->
+    <color name="terminal_background">#0C0C0C</color>
+    <color name="terminal_background_dark">#000000</color>
+    <color name="terminal_text">#00FF00</color>
+    <color name="terminal_text_dim">#00AA00</color>
+    <color name="terminal_accent">#00FFFF</color>
+    <color name="terminal_success">#00FF00</color>
+    <color name="terminal_error">#FF0000</color>
+    <color name="terminal_warning">#FFFF00</color>
+    <color name="terminal_border">#333333</color>
+</resources>

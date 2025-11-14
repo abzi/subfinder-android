@@ -81,7 +81,7 @@ class MainActivity : AppCompatActivity() {
         progressBar.visibility = View.VISIBLE
         progressBar.isIndeterminate = true
         statusText.visibility = View.VISIBLE
-        statusText.text = getString(R.string.scanning, domain)
+        statusText.text = "[*] Initializing scan for target: $domain"
         exportButton.visibility = View.GONE
         clearButton.visibility = View.GONE
 
@@ -90,7 +90,7 @@ class MainActivity : AppCompatActivity() {
                 val result = subdomainFinder.findSubdomains(domain) { progress ->
                     runOnUiThread {
                         if (!progress.completed) {
-                            statusText.text = "Querying ${progress.source}..."
+                            statusText.text = "[~] Querying ${progress.source}..."
                         }
                     }
                 }
@@ -117,12 +117,8 @@ class MainActivity : AppCompatActivity() {
         currentResults = result.subdomains.sorted()
         adapter.submitList(currentResults)
 
-        resultsTitle.text = getString(R.string.results_count, result.subdomains.size)
-        statusText.text = getString(
-            R.string.scan_complete,
-            result.subdomains.size,
-            result.totalTime / 1000.0
-        )
+        resultsTitle.text = "[*] OUTPUT (${result.subdomains.size})"
+        statusText.text = "[✓] Scan completed: ${result.subdomains.size} subdomains found in ${String.format("%.2f", result.totalTime / 1000.0)}s"
 
         if (currentResults.isNotEmpty()) {
             exportButton.visibility = View.VISIBLE
@@ -177,7 +173,7 @@ class MainActivity : AppCompatActivity() {
     private fun clearResults() {
         currentResults = emptyList()
         adapter.submitList(emptyList())
-        resultsTitle.text = getString(R.string.results_count, 0)
+        resultsTitle.text = "[*] OUTPUT (0)"
         exportButton.visibility = View.GONE
         clearButton.visibility = View.GONE
         statusText.visibility = View.GONE
