@@ -21,7 +21,7 @@ class SubdomainAdapter : ListAdapter<String, SubdomainAdapter.ViewHolder>(DiffCa
     }
 
     override fun onBindViewHolder(holder: ViewHolder, position: Int) {
-        holder.subdomainText.text = getItem(position)
+        holder.subdomainText.text = "[+] ${getItem(position)}"
     }
 
     class DiffCallback : DiffUtil.ItemCallback<String>() {
